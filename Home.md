@@ -1,8 +1,8 @@
 Welcome to the Arcus wiki!
 
-- [Overview](https://github.com/naver/arcus/wiki/1.-Overview)
-- FAQ
-- Use Cases
-- Articles
-- Documents
-- Release Notes
+1. [Overview](https://github.com/naver/arcus/wiki/1.-Overview)
+2. FAQ
+3. Use Cases
+4. Articles
+5. Documents
+6. Release Notes
